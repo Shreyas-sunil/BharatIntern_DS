@@ -1,15 +1,8 @@
-# BharatIntern_DS
-In this repository i completed the tasks that i got in the Machine Learning internship from Bharat Intern.
+# Bharat Intern: data science tasks
 
-TASK : 1
+| Task | Code |
+| --- | --- |
+| Predict survival on the Titanic | [Titanic_predictor](https://github.com/Shreyas-sunil/Titanic_predictor) |
+| Classify SMS messages as spam or not | [SMS_Spam_Detection](https://github.com/Shreyas-sunil/SMS_Spam_Detection) |
 
-Titanic Survival probablility Prediction :
-
-"Build a predictive model to determine the likelihood of survival for passengers on the Titanic using data science techniques in Python."
-
-
-TASK : 2
-
-SMS Spam classifier:
-
-"Develop a text classification model to classify SMS as either spam or non-spam using data science techniques in Python."
+The zip files hold the versions handed in during the internship (March 2024). The linked repositories are newer and contain corrections.
